@@ -1,0 +1,138 @@
+{
+  "n_images": 244,
+  "n_calibrated": 244,
+  "n_transplant_flagged": 84,
+  "mean_rel_absdiff_ranked": [
+    {
+      "measurement": "Cortical area",
+      "mean_rel_absdiff": 0.34209452129070894,
+      "ICC21": 0.5645448176487644
+    },
+    {
+      "measurement": "Parenchyma-to-sinus ratio",
+      "mean_rel_absdiff": 0.33875833932286104,
+      "ICC21": 0.8534670585129505
+    },
+    {
+      "measurement": "Parenchymal area",
+      "mean_rel_absdiff": 0.2938440585046516,
+      "ICC21": 0.6419364411473406
+    },
+    {
+      "measurement": "Cortical thickness",
+      "mean_rel_absdiff": 0.17318146838514786,
+      "ICC21": 0.6446545158069794
+    },
+    {
+      "measurement": "Renal sinus area",
+      "mean_rel_absdiff": 0.16087349383332133,
+      "ICC21": 0.9280238422380905
+    },
+    {
+      "measurement": "Parenchymal thickness",
+      "mean_rel_absdiff": 0.08561198690450876,
+      "ICC21": 0.7869718338399588
+    },
+    {
+      "measurement": "Kidney length",
+      "mean_rel_absdiff": 0.062157428804707766,
+      "ICC21": 0.8982863894604265
+    }
+  ],
+  "H1_cortical_thickness_worse_than_length": {
+    "cortical_thickness_rel_absdiff": 0.17318146838514786,
+    "kidney_length_rel_absdiff": 0.062157428804707766,
+    "ratio": 2.7861749064503005,
+    "verdict": "SUPPORTED"
+  },
+  "H2_corticomedullary_worse_than_capsule_sinus": {
+    "dice": {
+      "capsule": 0.9347255005202005,
+      "cortex": 0.5905552508013574,
+      "medulla": 0.6927825273078216,
+      "cec": 0.8353831748035118
+    },
+    "verdict": "SUPPORTED"
+  },
+  "propagation_slope_ranked": [
+    {
+      "measurement": "Cortical area",
+      "slope": 0.5256108643403762,
+      "r2": 0.45831930880895255,
+      "p": 4.569478325707365e-34
+    },
+    {
+      "measurement": "Parenchymal area",
+      "slope": 0.48501393082785244,
+      "r2": 0.4808805131321189,
+      "p": 2.594247887776179e-36
+    },
+    {
+      "measurement": "Kidney length",
+      "slope": 0.4284165495864752,
+      "r2": 0.7820994237097701,
+      "p": 4.9172476711885307e-82
+    },
+    {
+      "measurement": "Renal sinus area",
+      "slope": 0.33595036423907154,
+      "r2": 0.18437656360556215,
+      "p": 2.8163389048893986e-12
+    },
+    {
+      "measurement": "Parenchyma-to-sinus ratio",
+      "slope": 0.2654946971942457,
+      "r2": 0.027286803573375335,
+      "p": 0.010049766088272238
+    },
+    {
+      "measurement": "Cortical thickness",
+      "slope": 0.07254123778241295,
+      "r2": 0.036923741386650985,
+      "p": 0.0025757978940196217
+    },
+    {
+      "measurement": "Parenchymal thickness",
+      "slope": 0.05472640088899474,
+      "r2": 0.06104388328289922,
+      "p": 9.611905693215538e-05
+    }
+  ],
+  "amplification": [
+    {
+      "measurement": "Cortical thickness",
+      "driver": "cortex",
+      "median_rel_boundary_disp": 0.7234089687556828,
+      "median_rel_meas_error": 0.1459485322702386,
+      "resolved_ratio": 0.20175106830826403
+    },
+    {
+      "measurement": "Parenchymal thickness",
+      "driver": "cortex",
+      "median_rel_boundary_disp": 0.5299339119064419,
+      "median_rel_meas_error": 0.059617256513363595,
+      "resolved_ratio": 0.11249941770831384
+    },
+    {
+      "measurement": "Kidney length",
+      "driver": "capsule",
+      "median_rel_boundary_disp": 0.014569532666292231,
+      "median_rel_meas_error": 0.0267906903699663,
+      "resolved_ratio": 1.8388160405411413
+    },
+    {
+      "measurement": "Cortical area",
+      "driver": "cortex",
+      "median_rel_boundary_disp": 0.14526105663008326,
+      "median_rel_meas_error": 0.26510504733616236,
+      "resolved_ratio": 1.8250249136715948
+    },
+    {
+      "measurement": "Renal sinus area",
+      "driver": "cec",
+      "median_rel_boundary_disp": 0.05003516786619165,
+      "median_rel_meas_error": 0.1145392027514838,
+      "resolved_ratio": 2.2891739477679858
+    }
+  ]
+}

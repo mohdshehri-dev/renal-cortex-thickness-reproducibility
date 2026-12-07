@@ -1,0 +1,57 @@
+{
+  "quality_full534": {
+    "Fair": 486,
+    "Poor": 41,
+    "Unsatisfactory": 6,
+    "Good": 1
+  },
+  "quality_included300": {
+    "Fair": 300
+  },
+  "quality_excluded": {
+    "Fair": 186,
+    "Poor": 41,
+    "Unsatisfactory": 6,
+    "Good": 1
+  },
+  "median_kidney_length_cm": 10.05527490283022,
+  "median_cortical_thickness_cm": 0.4350087651537988,
+  "paired_CT_minus_KL": {
+    "mean_diff": 0.11102403958044008,
+    "ci_low": 0.08808578105532433,
+    "ci_high": 0.13255576213446246,
+    "p_two_sided_boot": 0.0,
+    "wilcoxon_p": 2.5237639072625587e-23
+  },
+  "transplant_CT_holm_p": 0.194803548656364,
+  "length_longitudinal_only": {
+    "n": 187,
+    "mean_rel_absdiff": 0.06113714131771152,
+    "median_rel_absdiff": 0.0250536308642265,
+    "vs_full_calibrated_mean": 0.062157428804707766
+  },
+  "length_longitudinal_rel_boundary_disp_median": 0.012805193964391608,
+  "concordance_300_vs_244": {
+    "cortical_thickness": {
+      "all300_mean": 0.1805633279484393,
+      "calibrated244_mean": 0.17318146838514786
+    },
+    "kidney_length": {
+      "all300_mean": 0.06315638072226319,
+      "calibrated244_mean": 0.062157428804707766
+    },
+    "cortex_area": {
+      "all300_mean": 0.35544713822175517,
+      "calibrated244_mean": 0.34209452129070894
+    },
+    "cec_area": {
+      "all300_mean": 0.1659838369921182,
+      "calibrated244_mean": 0.16087349383332133
+    }
+  },
+  "pixel_isotropy": {
+    "n_calibrated_rows": 429,
+    "max_anisotropy_frac": 0.0,
+    "n_with_anisotropy_gt_1pct": 0
+  }
+}

@@ -1,0 +1,6 @@
+.venv/
+kidneyUS_images_14_june_2022/
+repo/
+analysis/figures/
+__pycache__/
+.DS_Store
